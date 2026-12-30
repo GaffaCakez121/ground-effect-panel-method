@@ -1,4 +1,8 @@
-# Ground effect | Image-vortex panel method
+# Ride height and downforce
+
+<!-- navigation -->
+[Interactive case study](https://javidgaffar.com/#ground) · [Full portfolio PDF](https://javidgaffar.com/Javid-Gaffar-Engineering-Portfolio.pdf) · [All eight projects](https://github.com/javidgaffar)
+<!-- /navigation -->
 
 At 4°, the predicted coefficient rises from 0.563 to 1.037 when h/c falls from 0.40 to 0.10. Compare the change over equal gap increments to locate the most sensitive part of the curve.
 
