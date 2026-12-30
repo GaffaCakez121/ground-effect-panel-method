@@ -6,7 +6,7 @@
 
 At 4°, the predicted coefficient rises from 0.563 to 1.037 when h/c falls from 0.40 to 0.10. Compare the change over equal gap increments to locate the most sensitive part of the curve.
 
-[Technical study, portfolio pages 6–7](study.pdf) · [Clearance and angle sweep](sweep.csv)
+[Portfolio pages 14–16](https://javidgaffar.com/Javid-Gaffar-Engineering-Portfolio.pdf#page=14) · [Standalone study](study.pdf) · [Clearance and angle sweep](sweep.csv)
 
 ![Ground effect | Image-vortex panel method](assets/technical/ground.png)
 
